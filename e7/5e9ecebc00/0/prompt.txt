@@ -1,0 +1,17 @@
+is this error a problem
+
+ mise install
+mise Cannot parse Rekor public key with id cf1199155bddd051268d1f16ac5c0c75c009f6fb5a63f4177f8e18d7051e3fa0: Pkcs8 spki error : Ecdsa-P256 from der bytes to public key failed: unknown/unsupported algorithm OID: 1.2.840.10045.2.1
+golangci-lint@2.10.1                extract golangci-lint-2.10.1-darwin-arm64.ta… ✔
+Syncing completions for 1 tools...
+
+[zsh] -> /Users/tyceherrman/.local/share/mise-completions/zsh
+  golangci-lint -> _golangci-lint
+
+[bash] -> /Users/tyceherrman/.local/share/mise-completions/bash
+  golangci-lint -> golangci-lint
+
+[fish] -> /Users/tyceherrman/.local/share/mise-completions/fish
+  golangci-lint -> golangci-lint.fish
+
+golangci-lint@2.10.1                extract golangci-lint-2.10.1-darwin-arm64.ta…

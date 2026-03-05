@@ -1,0 +1,26 @@
+{
+  "cli_version": "dev",
+  "checkpoint_id": "e75e9ecebc00",
+  "strategy": "manual-commit",
+  "branch": "feat/add-hk-hook-manager",
+  "checkpoints_count": 1,
+  "files_touched": [
+    "cmd/entire/cli/strategy/hook_managers.go",
+    "cmd/entire/cli/strategy/hook_managers_test.go"
+  ],
+  "sessions": [
+    {
+      "metadata": "/e7/5e9ecebc00/0/metadata.json",
+      "transcript": "/e7/5e9ecebc00/0/full.jsonl",
+      "content_hash": "/e7/5e9ecebc00/0/content_hash.txt",
+      "prompt": "/e7/5e9ecebc00/0/prompt.txt"
+    }
+  ],
+  "token_usage": {
+    "input_tokens": 3,
+    "cache_creation_tokens": 16886,
+    "cache_read_tokens": 0,
+    "output_tokens": 130,
+    "api_call_count": 1
+  }
+}

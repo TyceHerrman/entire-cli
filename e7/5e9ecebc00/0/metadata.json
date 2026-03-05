@@ -1,0 +1,35 @@
+{
+  "cli_version": "dev",
+  "checkpoint_id": "e75e9ecebc00",
+  "session_id": "421eaa42-fe73-4865-8531-cddbd720034f",
+  "strategy": "manual-commit",
+  "created_at": "2026-03-05T21:39:18.69395Z",
+  "branch": "feat/add-hk-hook-manager",
+  "checkpoints_count": 1,
+  "files_touched": [
+    "cmd/entire/cli/strategy/hook_managers.go",
+    "cmd/entire/cli/strategy/hook_managers_test.go"
+  ],
+  "agent": "Claude Code",
+  "model": "claude-opus-4-6",
+  "turn_id": "ef1f8c9149c5",
+  "token_usage": {
+    "input_tokens": 3,
+    "cache_creation_tokens": 16886,
+    "cache_read_tokens": 0,
+    "output_tokens": 130,
+    "api_call_count": 1
+  },
+  "session_metrics": {
+    "turn_count": 1
+  },
+  "initial_attribution": {
+    "calculated_at": "2026-03-05T21:39:18.659724Z",
+    "agent_lines": 147,
+    "human_added": 0,
+    "human_modified": 0,
+    "human_removed": 0,
+    "total_committed": 147,
+    "agent_percentage": 100
+  }
+}
